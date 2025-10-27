@@ -25,7 +25,7 @@ struct LibraryView: View {
                         .frame(width: 330, height: 80)
                 }
                 NavigationLink {
-                    ///About
+                    CultureView()
                 } label: {
                     SettingsButtonView(butTitle: "Culture of entertainment")
                         .frame(width: 330, height: 80)

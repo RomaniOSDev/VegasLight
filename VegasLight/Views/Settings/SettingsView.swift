@@ -14,7 +14,7 @@ struct SettingsView: View {
             MainBackView()
             VStack(spacing: 40){
                 Button {
-                    if let url = URL(string: "https://github.com/RomanGlavatskiy/VegasLight") {
+                    if let url = URL(string: "https://www.termsfeed.com/live/2580bd63-8ce7-4fd1-962c-3270bcf81fe0") {
                         UIApplication.shared.open(url)
                     }
                 } label: {
@@ -22,7 +22,7 @@ struct SettingsView: View {
                         .frame(width: 330, height: 80)
                 }
                 Button {
-                    if let url = URL(string: "https://github.com/RomanGlavatskiy/VegasLight") {
+                    if let url = URL(string: "https://www.termsfeed.com/live/1cbbd54d-7ecc-49ec-a3a1-29d722874387") {
                         UIApplication.shared.open(url)
                     }
                 } label: {
