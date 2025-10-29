@@ -43,6 +43,11 @@ struct MainView: View {
 
                     }
                     NavigationLink {
+                        NewsView()
+                    } label: {
+                        MainButtonView(title: "News for Vegas")
+                    }
+                    NavigationLink {
                         ChoosePlayView()
                     } label: {
                         Image(.playButLabel)
