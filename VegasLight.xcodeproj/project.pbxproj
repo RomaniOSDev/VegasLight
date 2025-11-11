@@ -7,6 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7449118A2EC3B69B00FA3E51 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = 744911892EC3B69B00FA3E51 /* AppsFlyerLib */; };
+		744911912EC3B77A00FA3E51 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7449118F2EC3B77A00FA3E51 /* Extensions.swift */; };
+		744911922EC3B77A00FA3E51 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7449118E2EC3B77A00FA3E51 /* LoaderViewController.swift */; };
+		744911932EC3B77A00FA3E51 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7449118D2EC3B77A00FA3E51 /* InternetViewController.swift */; };
+		744911942EC3B77A00FA3E51 /* OneSignalService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7449118C2EC3B77A00FA3E51 /* OneSignalService.swift */; };
+		744911952EC3B77A00FA3E51 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7449118B2EC3B77A00FA3E51 /* CheckLink.swift */; };
+		744911992EC3B80700FA3E51 /* OneSignalFramework in Frameworks */ = {isa = PBXBuildFile; productRef = 744911982EC3B80700FA3E51 /* OneSignalFramework */; };
 		74A3CA1B2EB2097000DD63E7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74A3CA122EB2097000DD63E7 /* Assets.xcassets */; };
 		74A3CA1D2EB2097000DD63E7 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74A3CA152EB2097000DD63E7 /* LaunchScreen.storyboard */; };
 		74A3CA1E2EB2097000DD63E7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 74A3CA172EB2097000DD63E7 /* Main.storyboard */; };
@@ -45,6 +52,12 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		7449118B2EC3B77A00FA3E51 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		7449118C2EC3B77A00FA3E51 /* OneSignalService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneSignalService.swift; sourceTree = "<group>"; };
+		7449118D2EC3B77A00FA3E51 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		7449118E2EC3B77A00FA3E51 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		7449118F2EC3B77A00FA3E51 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		744911962EC3B7DC00FA3E51 /* VegasLight.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VegasLight.entitlements; sourceTree = "<group>"; };
 		74A3C9EA2EB2097000DD63E7 /* CountQuestionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountQuestionView.swift; sourceTree = "<group>"; };
 		74A3C9EB2EB2097000DD63E7 /* MainBackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainBackView.swift; sourceTree = "<group>"; };
 		74A3C9EC2EB2097000DD63E7 /* MainButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainButtonView.swift; sourceTree = "<group>"; };
@@ -92,6 +105,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				744911992EC3B80700FA3E51 /* OneSignalFramework in Frameworks */,
+				7449118A2EC3B69B00FA3E51 /* AppsFlyerLib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -113,6 +128,18 @@
 				C19C6C8B650412CAFC5D3B6D /* Pods-VegasLight.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		744911902EC3B77A00FA3E51 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				7449118B2EC3B77A00FA3E51 /* CheckLink.swift */,
+				7449118C2EC3B77A00FA3E51 /* OneSignalService.swift */,
+				7449118D2EC3B77A00FA3E51 /* InternetViewController.swift */,
+				7449118E2EC3B77A00FA3E51 /* LoaderViewController.swift */,
+				7449118F2EC3B77A00FA3E51 /* Extensions.swift */,
+			);
+			path = LoadingView;
 			sourceTree = "<group>";
 		};
 		74A3C9EF2EB2097000DD63E7 /* Helpers */ = {
@@ -216,6 +243,7 @@
 				74A3CA0C2EB2097000DD63E7 /* Play */,
 				74A3CA0E2EB2097000DD63E7 /* Settings */,
 				74A3CA0F2EB2097000DD63E7 /* MainView.swift */,
+				744911902EC3B77A00FA3E51 /* LoadingView */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -223,6 +251,7 @@
 		74A3CA1A2EB2097000DD63E7 /* VegasLight */ = {
 			isa = PBXGroup;
 			children = (
+				744911962EC3B7DC00FA3E51 /* VegasLight.entitlements */,
 				74A3C9EF2EB2097000DD63E7 /* Helpers */,
 				74A3C9F32EB2097000DD63E7 /* Models */,
 				74A3C9F72EB2097000DD63E7 /* ViewModels */,
@@ -301,6 +330,10 @@
 				Base,
 			);
 			mainGroup = 74E0D66D2EA7F671000F66C4;
+			packageReferences = (
+				744911882EC3B69B00FA3E51 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+				744911972EC3B80700FA3E51 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */,
+			);
 			productRefGroup = 74E0D6772EA7F671000F66C4 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -370,6 +403,11 @@
 				74A3CA2D2EB2097000DD63E7 /* LibraryView.swift in Sources */,
 				74A3CA2E2EB2097000DD63E7 /* StarSimpleView.swift in Sources */,
 				74A3CA2F2EB2097000DD63E7 /* StarsView.swift in Sources */,
+				744911912EC3B77A00FA3E51 /* Extensions.swift in Sources */,
+				744911922EC3B77A00FA3E51 /* LoaderViewController.swift in Sources */,
+				744911932EC3B77A00FA3E51 /* InternetViewController.swift in Sources */,
+				744911942EC3B77A00FA3E51 /* OneSignalService.swift in Sources */,
+				744911952EC3B77A00FA3E51 /* CheckLink.swift in Sources */,
 				74A3CA302EB2097000DD63E7 /* NewsDetailView.swift in Sources */,
 				74A3CA312EB2097000DD63E7 /* NewsView.swift in Sources */,
 				74A3CA322EB2097000DD63E7 /* MatchCardView.swift in Sources */,
@@ -416,8 +454,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VegasLight/VegasLight.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VegasLight/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -430,7 +469,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ber.v3g4sl1ght;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -453,8 +492,9 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VegasLight/VegasLight.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VegasLight/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -467,7 +507,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.ber.v3g4sl1ght;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -625,6 +665,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		744911882EC3B69B00FA3E51 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.17.7;
+			};
+		};
+		744911972EC3B80700FA3E51 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-iOS-SDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.2.15;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		744911892EC3B69B00FA3E51 /* AppsFlyerLib */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 744911882EC3B69B00FA3E51 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */;
+			productName = AppsFlyerLib;
+		};
+		744911982EC3B80700FA3E51 /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 744911972EC3B80700FA3E51 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalFramework;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 74E0D66E2EA7F671000F66C4 /* Project object */;
 }
