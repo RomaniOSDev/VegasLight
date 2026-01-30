@@ -12,6 +12,7 @@ import WebKit
 class WebviewVC: UIViewController, WKNavigationDelegate  {
     
     private let oneSignalService = OneSignalService.shared
+    private var didRetryLoadAfterUnsupportedURL = false
         
     func obtainCookies() {
         let standartStorage: UserDefaults = UserDefaults.standard
@@ -39,6 +40,7 @@ class WebviewVC: UIViewController, WKNavigationDelegate  {
         privacyConfiguration.defaultWebpagePreferences = privacyPreferences
         let webView = WKWebView(frame: .zero, configuration: privacyConfiguration)
         webView.translatesAutoresizingMaskIntoConstraints = false
+        webView.customUserAgent = "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
         return webView
     }()
     
@@ -103,7 +105,14 @@ class WebviewVC: UIViewController, WKNavigationDelegate  {
         saveCookies()
         decisionHandler(.allow)
     }
-    
+
+    func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) {
+        if SaveService.lastUrl == nil, let url = webView.url {
+            SaveService.lastUrl = url
+            print("Last url saved on commit: \(url)")
+        }
+    }
+
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         print("Checking web view url")
         if let url = webView.url {
@@ -112,6 +121,24 @@ class WebviewVC: UIViewController, WKNavigationDelegate  {
             if SaveService.lastUrl == nil {
                 SaveService.lastUrl = url
                 print("Last url: \(String(describing: SaveService.lastUrl))")
+            }
+        }
+    }
+
+    func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) {
+        let nsError = error as NSError
+        if nsError.domain == NSURLErrorDomain, nsError.code == NSURLErrorUnsupportedURL {
+            if !didRetryLoadAfterUnsupportedURL {
+                didRetryLoadAfterUnsupportedURL = true
+                DispatchQueue.main.asyncAfter(deadline: .now() + 4.0) { [weak self, weak webView] in
+                    guard let self = self, let webView = webView else { return }
+                    webView.load(URLRequest(url: self.termsURL))
+                }
+            } else {
+                if SaveService.lastUrl == nil {
+                    SaveService.lastUrl = termsURL
+                    print("Last url saved after retry failed: \(termsURL)")
+                }
             }
         }
     }

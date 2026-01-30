@@ -18,7 +18,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         AppsFlyerLib.shared().appsFlyerDevKey = "EDLzcJEtDqoFJECa9iZzJh"
         AppsFlyerLib.shared().appleAppID = "6754559339"
         AppsFlyerLib.shared().delegate = self
-        AppsFlyerLib.shared().isDebug = true
+        AppsFlyerLib.shared().isDebug = false
         AppsFlyerLib.shared().disableAdvertisingIdentifier = true
         
         AppsFlyerLib.shared().start()

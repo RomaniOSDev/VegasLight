@@ -22,6 +22,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         // MARK: - Определяем стартовый контроллер
         let controller: UIViewController = {
             guard let lastUrl = SaveService.lastUrl, !lastUrl.absoluteString.isEmpty else {
+                print("no Last URL")
                 return LoadingSplash()
             }
             print("Last URL:", lastUrl)

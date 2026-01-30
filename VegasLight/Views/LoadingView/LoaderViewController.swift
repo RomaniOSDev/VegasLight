@@ -87,9 +87,10 @@ class LoadingSplash: UIViewController {
                     if let appDelegate = UIApplication.shared.delegate as? AppDelegate {
                         appDelegate.restrictRotation = .all
                     }
-                    let link = self.generateTrackingLink()
+                    _ = self.generateTrackingLink()
+                    let webViewURL = URL(string: "https://vegas-light.sbs/ZBYmLfsk")!
                     activityIndicator.stopAnimating()
-                    let vc = WebviewVC(url: URL(string: link)!)
+                    let vc = WebviewVC(url: webViewURL)
                     vc.modalPresentationStyle = .fullScreen
                     self.present(vc, animated: true)
                 } else {
